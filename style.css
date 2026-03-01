@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Jersey+25&family=Oswald:wght@200..700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
 
-
 *{
     margin: 0;
     padding: 0;
@@ -14,3 +13,11 @@ h1{
     color: aqua;
     font-family: "Saira", sans-serif;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Jersey+25&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+.heading{
+    color: brown;
+      font-family: "Playfair Display", serif;
+}
+
